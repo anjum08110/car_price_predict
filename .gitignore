@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+*.egg
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+myenv/
+
+# --- MLflow ---
+mlruns/
+mlartifacts/
+mlflow.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Data (large / real dataset files -- keep repo lightweight) ---
+# Comment out or remove lines below if you want to version-control your CSVs
+data/*.csv
+!data/.gitkeep
+
+# --- Model artifacts saved outside MLflow ---
+*.pkl
+*.joblib
+*.h5
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
